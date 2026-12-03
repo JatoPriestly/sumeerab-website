@@ -1,0 +1,172 @@
+.icon {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  width: 1em;
+  height: 1em;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.icon::before,
+.icon::after,
+.icon > span,
+.brand-mark > span,
+.brand-mark > span::before,
+.brand-mark > span::after {
+  position: absolute;
+  display: block;
+  content: "";
+}
+
+.brand-mark > span {
+  position: relative;
+  width: 1.25rem;
+  height: 1.25rem;
+  background: linear-gradient(108deg, transparent 44%, currentColor 45% 52%, transparent 53%) center bottom / 40% 64% no-repeat;
+}
+
+.brand-mark > span::before {
+  top: 29%;
+  left: 1%;
+  width: 52%;
+  height: 34%;
+  border-radius: 0 80% 0 80%;
+  background: currentColor;
+  transform: rotate(11deg);
+}
+
+.brand-mark > span::after {
+  top: 16%;
+  right: 1%;
+  width: 51%;
+  height: 38%;
+  border-radius: 80% 0 80% 0;
+  background: currentColor;
+  transform: rotate(-14deg);
+}
+
+.icon-pin::before {
+  inset: 11% 18% 23%;
+  border: 1.5px solid;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+}
+
+.icon-pin::after {
+  inset: 31% 37% 42%;
+  border: 1.5px solid;
+  border-radius: 50%;
+}
+
+.icon-certificate::before {
+  inset: 10% 19%;
+  border: 1.5px solid;
+  border-radius: 2px;
+}
+
+.icon-certificate::after {
+  inset: 33% 33% 34%;
+  border-block: 1.5px solid;
+}
+
+.icon-calendar::before {
+  inset: 22% 12% 12%;
+  border: 1.5px solid;
+  border-radius: 3px;
+}
+
+.icon-calendar::after {
+  inset: 13% 32% 58%;
+  border-inline: 1.5px solid;
+}
+
+.icon-calendar {
+  background: linear-gradient(currentColor, currentColor) center 50% / 70% 1.5px no-repeat;
+}
+
+.service-icon .icon {
+  font-size: 1.65rem;
+}
+
+.icon-seed::before {
+  inset: 25% 43% 43% 4%;
+  border: 1.5px solid;
+  border-radius: 0 80% 0 80%;
+}
+
+.icon-seed::after {
+  inset: 14% 6% 49% 49%;
+  border: 1.5px solid;
+  border-radius: 80% 0 80% 0;
+}
+
+.icon-seed > span {
+  inset: 43% 0 10% 48%;
+  border-left: 1.5px solid;
+}
+
+.icon-box::before {
+  inset: 18% 11% 15%;
+  border: 1.5px solid;
+  border-radius: 3px;
+}
+
+.icon-box::after {
+  inset: 19% 35% 54%;
+  border: 1.5px solid;
+  border-top: 0;
+  border-radius: 0 0 2px 2px;
+}
+
+.icon-trade {
+  background:
+    linear-gradient(currentColor, currentColor) 45% 35% / 67% 1.5px no-repeat,
+    linear-gradient(currentColor, currentColor) 55% 66% / 67% 1.5px no-repeat;
+}
+
+.icon-trade::before,
+.icon-trade::after {
+  width: 25%;
+  height: 25%;
+  border-top: 1.5px solid;
+  border-right: 1.5px solid;
+}
+
+.icon-trade::before {
+  top: 22%;
+  right: 15%;
+  transform: rotate(45deg);
+}
+
+.icon-trade::after {
+  bottom: 21%;
+  left: 15%;
+  transform: rotate(-135deg);
+}
+
+.icon-menu::before,
+.icon-menu::after {
+  right: 7%;
+  left: 7%;
+  height: 1.5px;
+  background: currentColor;
+}
+
+.icon-menu::before {
+  top: 35%;
+}
+
+.icon-menu::after {
+  bottom: 35%;
+}
+
+.menu-toggle[aria-expanded="true"] .icon-menu::before {
+  top: 50%;
+  transform: rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] .icon-menu::after {
+  top: 50%;
+  transform: rotate(-45deg);
+}
